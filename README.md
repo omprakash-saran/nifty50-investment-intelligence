@@ -48,8 +48,6 @@ source venv/bin/activate        # On Windows: venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-> **Note:** The large mod
-
 ### 3. Run the dashboard
 
 ```bash
